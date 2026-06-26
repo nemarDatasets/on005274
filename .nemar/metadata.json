@@ -1,45 +1,13 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "UV_EEG",
+  "description": "UV_EEG is an EEG dataset containing electroencephalography recordings mirrored from OpenNeuro (ds005274). The dataset includes raw EEG data in multiple formats (.eeg, .vhdr, .vmrk) along with associated metadata files (.json, .tsv) and documentation (.md). This is an unmodified mirror of the source dataset and provides neuroimaging data suitable for EEG analysis and research applications.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Yukako Ito": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds005274.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on005274",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005274",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "0.0 KB (1 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "UV_EEG is an EEG dataset containing electroencephalography recordings mirrored from OpenNeuro (ds005274). The dataset includes raw EEG data in multiple formats (.eeg, .vhdr, .vmrk) along with associated metadata files (.json, .tsv) and documentation (.md). This is an unmodified mirror of the source dataset and provides neuroimaging data suitable for EEG analysis and research applications.",
   "keywords": [
     {
       "term": "EEG"
@@ -57,5 +25,38 @@
       "term": "OpenNeuro"
     }
   ],
-  "source_hash": "654eb37e0f382898e0a604fabb2ddb2aa7a361557fa72ffb99fa00a60606be0b"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/on005274",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005274",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds005274.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "75.2 MB (67 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "6221a31683034e8f42869c41bc54269a4ae1843d8004e73b8cdc93a4266a04a1"
 }
