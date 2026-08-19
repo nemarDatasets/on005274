@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "UV_EEG",
-  "description": "UV_EEG is an EEG dataset containing electroencephalography recordings mirrored from OpenNeuro (ds005274). The dataset includes raw EEG data in multiple formats (.eeg, .vhdr, .vmrk) along with associated metadata files (.json, .tsv) and documentation (.md). This is an unmodified mirror of the source dataset and provides neuroimaging data suitable for EEG analysis and research applications.",
+  "description": "This dataset contains EEG recordings collected as part of the UV_EEG study by Yukako Ito, mirrored on NEMAR from the original OpenNeuro repository. It provides electrophysiological data intended for reuse in EEG research, following BIDS standards for data organization.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -13,16 +13,12 @@
       "term": "EEG"
     },
     {
-      "term": "electroencephalography"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "neuroimaging"
-    },
-    {
-      "term": "brain activity"
-    },
-    {
-      "term": "OpenNeuro"
     }
   ],
   "related_identifiers": [
@@ -32,14 +28,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005274",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.18112/openneuro.ds005274.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005274",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
