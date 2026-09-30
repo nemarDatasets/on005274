@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "UV_EEG",
-  "description": "This dataset contains EEG recordings collected as part of the UV_EEG study by Yukako Ito, mirrored on NEMAR from the original OpenNeuro repository. It provides electrophysiological data intended for reuse in EEG research, following BIDS standards for data organization.",
+  "description": "UV_EEG is an EEG dataset by Yukako Ito, distributed in BIDS format. It is mirrored on NEMAR from the original OpenNeuro deposit (ds005274). The README provides no further details about participants, experimental paradigm, or acquisition.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,9 +16,6 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -43,7 +40,7 @@
     "eeg"
   ],
   "sizes": [
-    "75.2 MB (67 files)"
+    "71.76 MB (67 files)"
   ],
   "formats": [
     ".eeg",
